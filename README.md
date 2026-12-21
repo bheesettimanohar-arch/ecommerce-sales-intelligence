@@ -18,9 +18,9 @@ While total sales grew +29.5% in 2016 and +20.4% in 2017, overall profit margin 
   - **Bookcases:** $114,880 sales → **-$3,473 loss** (-3.0% margin)
   - **Supplies:** $46,674 sales → **-$1,189 loss** (-2.6% margin)
 
-![YoY Growth]01_yoy_growth.png/Screenshot 2026-12-21 114514.png
+![YoY Growth]https://github.com/bheesettimanohar-arch/ecommerce-sales-intelligence/blob/1a60d7d666951344e50780938ef6a18e8732e22e/01_yoy_growth.png/Screenshot%202026-12-21%20114514.png
 
-![Furniture Share]02_furniture_category_share.png/Screenshot 2026-12-21 115452.png
+![Furniture Share]https://github.com/bheesettimanohar-arch/ecommerce-sales-intelligence/blob/1a60d7d666951344e50780938ef6a18e8732e22e/02_furniture_category_share.png/Screenshot%202026-12-21%20115452.png
 
 ---
 
@@ -32,7 +32,8 @@ Discounts are directly eroding margins. The **30% discount level** is the exact 
 - **30% Discount (Breaking Point):** **-11.5% avg margin** | **92% of orders lose money** | **-$10,369 profit**
 - **50%–70% Discounts:** 100% of orders lose money (-$20,506 at 50%; -$40,075 at 70%)
 
-![Discount Threshold]discount_erodes_profit.png/Screenshot 2026-12-21 121003.png
+![Discount Threshold]https://github.com/bheesettimanohar-arch/ecommerce-sales-intelligence/blob/1a60d7d666951344e50780938ef6a18e8732e22e/03_discount_erodes_profit.png/Screenshot%202026-12-21%20121003.png
+
 
 ---
 
@@ -46,7 +47,7 @@ The 30%+ discount losses are heavily concentrated rather than spread across the 
   - **Pennsylvania:** $73,189 sales at 30%+ → **-$16,140 loss** (11.9% of zone loss)
 - **Segment Impact:** The **Consumer** segment absorbs **53%** of total discount losses.
 
-![State Losses]discount_erodes_profit.png/Screenshot 2026-12-21 121003.png
+![State Losses]https://github.com/bheesettimanohar-arch/ecommerce-sales-intelligence/blob/1a60d7d666951344e50780938ef6a18e8732e22e/04_five_states_discount_losses.png/Screenshot%202026-12-21%20121938.png
 
 ---
 
@@ -59,5 +60,4 @@ The 30%+ discount losses are heavily concentrated rather than spread across the 
 
 ## Dataset & Tools
 - **Dataset:** `SampleSuperstore.csv` (Kaggle Sample Superstore)
-- **Tools:** Julius AI (Python-backed analysis & visualization), GitHub (Documentation & portfolio showcase)
-```[cite: 1, 2, 3, 4]
+- **Tools:** Julius AI (Python-backed analysis & visualization), GitHub (Documentation)
