@@ -18,9 +18,9 @@ While total sales grew +29.5% in 2016 and +20.4% in 2017, overall profit margin 
   - **Bookcases:** $114,880 sales → **-$3,473 loss** (-3.0% margin)
   - **Supplies:** $46,674 sales → **-$1,189 loss** (-2.6% margin)
 
-![YoY Growth](01_yoy_growth.png/Screenshot 2026-12-21 114514.png
-)
-![Furniture Share](02_furniture_category_share.png/Screenshot 2026-12-21 115452.png)
+![YoY Growth]01_yoy_growth.png/Screenshot 2026-12-21 114514.png
+
+![Furniture Share]02_furniture_category_share.png/Screenshot 2026-12-21 115452.png
 
 ---
 
@@ -32,7 +32,7 @@ Discounts are directly eroding margins. The **30% discount level** is the exact 
 - **30% Discount (Breaking Point):** **-11.5% avg margin** | **92% of orders lose money** | **-$10,369 profit**
 - **50%–70% Discounts:** 100% of orders lose money (-$20,506 at 50%; -$40,075 at 70%)
 
-![Discount Threshold](_discount_erodes_profit.png/Screenshot 2026-12-21 121003.png)
+![Discount Threshold]discount_erodes_profit.png/Screenshot 2026-12-21 121003.png
 
 ---
 
@@ -46,7 +46,7 @@ The 30%+ discount losses are heavily concentrated rather than spread across the 
   - **Pennsylvania:** $73,189 sales at 30%+ → **-$16,140 loss** (11.9% of zone loss)
 - **Segment Impact:** The **Consumer** segment absorbs **53%** of total discount losses.
 
-![State Losses](_discount_erodes_profit.png/Screenshot 2026-12-21 121003.png)
+![State Losses]discount_erodes_profit.png/Screenshot 2026-12-21 121003.png
 
 ---
 
